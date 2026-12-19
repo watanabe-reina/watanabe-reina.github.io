@@ -304,3 +304,12 @@ img {
     font-size: 28px;
   }
 }
+
+/* Mobile spacing for subpages */
+@media (max-width: 768px) {
+  .page-content {
+    padding-left: 20px;
+    padding-right: 20px;
+    box-sizing: border-box;
+  }
+}
