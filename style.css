@@ -803,7 +803,7 @@ img {
 /* Small atmospheric illustrations */
 
 .collection-grid-wide > .collection-item:not(:first-child) .collection-image img {
-  width: 180px;
+  width: 140px;
   height: auto;
   max-width: 100%;
   object-fit: contain;
