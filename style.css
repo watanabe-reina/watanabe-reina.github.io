@@ -313,3 +313,52 @@ img {
     box-sizing: border-box;
   }
 }
+
+
+/* Academic and professional history */
+
+.history-list {
+  display: grid;
+  gap: 24px;
+  margin: 24px 0;
+}
+
+.history-item {
+  display: grid;
+  grid-template-columns: 130px minmax(0, 1fr);
+  gap: 20px;
+  align-items: start;
+}
+
+.history-year {
+  color: #777777;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.history-detail {
+  min-width: 0;
+  line-height: 1.8;
+}
+
+.history-title {
+  font-weight: 600;
+}
+
+.history-description {
+  color: #666666;
+  font-size: 14px;
+}
+
+/* History layout on mobile devices */
+
+@media (max-width: 600px) {
+  .history-item {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+
+  .history-list {
+    gap: 24px;
+  }
+}
