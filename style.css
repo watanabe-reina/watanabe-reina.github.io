@@ -571,3 +571,69 @@ img {
     padding-left: 20px;
   }
 }
+
+
+/* ========================================
+   Links
+   ======================================== */
+
+.links-section {
+  margin-top: 36px;
+  padding-bottom: 28px;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.links-section:last-child {
+  border-bottom: none;
+}
+
+.links-section h2 {
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: #50738f;
+  line-height: 1.4;
+  margin-bottom: 20px;
+}
+
+.links-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.links-list li {
+  margin-bottom: 20px;
+  line-height: 1.7;
+}
+
+.links-list a {
+  color: #333;
+  font-size: 1.05rem;
+  text-decoration: none;
+}
+
+.links-list a::after {
+  content: " ↗";
+  font-size: 0.85em;
+  color: #50738f;
+}
+
+.links-list a:hover,
+.links-list a:focus-visible {
+  color: #50738f;
+  text-decoration: underline;
+}
+
+.links-description {
+  display: block;
+  margin-top: 4px;
+  font-size: 0.85rem;
+  color: #666;
+}
+
+@media (max-width: 600px) {
+  .links-section {
+    margin-top: 28px;
+    padding-bottom: 20px;
+  }
+}
