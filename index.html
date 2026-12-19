@@ -3,77 +3,140 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Reina Watanabe | Academic Website</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      color: #334155;
-      background-color: #fafbfc;
-      max-width: 850px;
-      margin: 60px auto;
-      padding: 0 25px;
-      line-height: 1.8;
-    }
-    h1 {
-      color: #244b60;
-      font-size: 36px;
-      margin-bottom: 0;
-    }
-    h2 {
-      color: #244b60;
-      border-bottom: 1px solid #cbd5e1;
-      margin-top: 40px;
-    }
-    a {
-      color: #28778b;
-    }
-    footer {
-      margin-top: 60px;
-      font-size: 13px;
-      color: #64748b;
-    }
-  </style>
+
+  <title>Reina Watanabe | Personal Academic Website</title>
+
+  <meta name="description" content="Personal academic website of Reina Watanabe, Technical Assistant at CEReS, Chiba University.">
+
+  <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-  <header>
-    <h1>Reina Watanabe</h1>
-    <p lang="ja">渡辺 玲奈</p>
-    <p>
-      Technical Assistant<br>
-      Center for Environmental Remote Sensing (CEReS)<br>
-      Chiba University, Japan
-    </p>
+  <!-- Header / Navigation -->
+  <header class="site-header">
+
+    <a class="site-name" href="index.html">
+      Reina Watanabe
+    </a>
+
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="research.html">Research</a>
+      <a href="publications.html">Publications</a>
+      <a href="profile.html">Profile</a>
+      <a href="outreach.html">Outreach</a>
+      <a href="miscellaneous.html">Miscellaneous</a>
+      <a href="links.html">Links</a>
+    </nav>
+
   </header>
 
-  <main>
-    <h2>About</h2>
-    <p>
-      My interests include satellite Earth observation,
-      environmental remote sensing, meteorology,
-      and Earth sciences.
-    </p>
+  <main class="container">
 
-    <h2>Research Interests</h2>
-    <ul>
-      <li>Satellite Earth observation</li>
-      <li>Environmental remote sensing</li>
-      <li>Evapotranspiration and precipitation</li>
-      <li>Meteorology and Earth sciences</li>
-    </ul>
+    <!-- Profile -->
+    <section class="hero">
 
-    <h2>Professional Qualification</h2>
-    <p>Certified Weather Forecaster, Japan</p>
+      <img
+        class="profile-photo"
+        src="profile.png"
+        alt="Reina Watanabe in a desert landscape"
+      >
 
-    <h2>Links</h2>
-    <p>
-      <a href="https://www.cr.chiba-u.jp/">CEReS</a>
-      |
-      <a href="https://github.com/watanabe-reina">GitHub</a>
-    </p>
+      <div class="hero-text">
+
+        <h1>Reina Watanabe</h1>
+
+        <p class="japanese-name" lang="ja">
+          渡辺 玲奈
+        </p>
+
+        <p class="affiliation">
+          Technical Assistant<br>
+          Center for Environmental Remote Sensing (CEReS)<br>
+          Chiba University, Japan
+        </p>
+
+      </div>
+
+    </section>
+
+    <!-- Six main sections -->
+    <section class="section-grid" aria-label="Website sections">
+
+      <!-- 01 Research -->
+      <a class="section-item" href="research.html">
+        <span class="section-number">01</span>
+        <h2>Research</h2>
+        <p>
+          Research interests, projects,
+          and field activities.
+        </p>
+        <span class="section-arrow" aria-hidden="true">→</span>
+      </a>
+
+      <!-- 02 Publications -->
+      <a class="section-item" href="publications.html">
+        <span class="section-number">02</span>
+        <h2>Publications</h2>
+        <p>
+          Journal articles and conference
+          presentations.
+        </p>
+        <span class="section-arrow" aria-hidden="true">→</span>
+      </a>
+
+      <!-- 03 Profile -->
+      <a class="section-item" href="profile.html">
+        <span class="section-number">03</span>
+        <h2>Profile</h2>
+        <p>
+          Academic and professional background,
+          and qualifications.
+        </p>
+        <span class="section-arrow" aria-hidden="true">→</span>
+      </a>
+
+      <!-- 04 Outreach -->
+      <a class="section-item" href="outreach.html">
+        <span class="section-number">04</span>
+        <h2>Outreach</h2>
+        <p>
+          Science communication and
+          educational activities.
+        </p>
+        <span class="section-arrow" aria-hidden="true">→</span>
+      </a>
+
+      <!-- 05 Miscellaneous Specimens -->
+      <a class="section-item" href="miscellaneous.html">
+        <span class="section-number">05</span>
+        <h2>Miscellaneous Specimens</h2>
+        <p lang="ja">謎アイテム収蔵室</p>
+        <p>
+          A collection of curious objects
+          from research and beyond.
+        </p>
+        <span class="section-arrow" aria-hidden="true">→</span>
+      </a>
+
+      <!-- 06 Links -->
+      <a class="section-item" href="links.html">
+        <span class="section-number">06</span>
+        <h2>Links</h2>
+        <p>
+          Academic profiles and
+          related resources.
+        </p>
+        <span class="section-arrow" aria-hidden="true">→</span>
+      </a>
+
+    </section>
+
   </main>
 
-  <footer>
+  <!-- Footer -->
+  <footer class="site-footer">
     &copy; 2026 Reina Watanabe
   </footer>
 
