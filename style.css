@@ -613,8 +613,11 @@ img {
 }
 
 .links-list a::after {
-  content: " ↗";
+  content: "\2197";
+  display: inline-block;
+  margin-left: 6px;
   font-size: 0.85em;
+  font-weight: 500;
   color: #50738f;
 }
 
