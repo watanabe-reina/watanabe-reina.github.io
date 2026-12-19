@@ -808,3 +808,30 @@ img {
   max-width: 100%;
   object-fit: contain;
 }
+
+/* Collection reuse note */
+
+.collection-reuse {
+  margin-top: 36px;
+  padding: 20px 24px;
+  background: #f7f8fa;
+  border-radius: 6px;
+}
+
+.collection-reuse h2 {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #50738f;
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+.collection-reuse p {
+  font-size: 0.9rem;
+  line-height: 1.8;
+}
+
+.collection-reuse p[lang="ja"] {
+  color: #666;
+  font-size: 0.85rem;
+}
