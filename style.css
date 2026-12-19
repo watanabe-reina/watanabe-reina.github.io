@@ -505,7 +505,11 @@ img {
 }
 
 .outreach-section h2 {
-  margin-bottom: 20px;
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: #50738f;
+  line-height: 1.4;
+  margin-bottom: 24px;
 }
 
 .outreach-section h3 {
