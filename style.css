@@ -783,3 +783,19 @@ img {
     height: 220px;
   }
 }
+
+/* Atmospheric Doodles gallery layout */
+
+.collection-grid-wide > .collection-item:first-child {
+  grid-column: 1 / -1;
+}
+
+.collection-grid-wide > .collection-item:first-child .collection-image {
+  height: 300px;
+}
+
+@media (max-width: 600px) {
+  .collection-grid-wide > .collection-item:first-child .collection-image {
+    height: 220px;
+  }
+}
