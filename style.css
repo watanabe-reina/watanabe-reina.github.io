@@ -1,0 +1,306 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Noto+Sans+JP:wght@400;500&display=swap');
+
+/* ========================================
+   1. Basic settings
+   基本設定・色・フォント
+======================================== */
+
+:root {
+  --background: #ffffff;
+  --text: #20252b;
+  --muted: #68717c;
+  --accent: #2563eb;
+  --line: #e5e7eb;
+  --max-width: 1100px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--text);
+  font-family: 'Montserrat', 'Noto Sans JP', sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.8;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* ========================================
+   2. Header and navigation
+   ヘッダー・ナビゲーション
+======================================== */
+
+.site-header {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 28px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.site-name {
+  color: var(--text);
+  font-size: 15px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 22px;
+}
+
+.site-nav a {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.site-nav a:hover,
+.site-nav a.active,
+.site-nav a[aria-current="page"] {
+  color: var(--accent);
+}
+
+/* ========================================
+   3. Main layout
+   メインページの基本構造
+======================================== */
+
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+/* ========================================
+   4. Profile section
+   写真・氏名・所属
+======================================== */
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  padding: 80px 0 90px;
+}
+
+.profile-photo {
+  display: block;
+  width: 220px;
+  height: auto;
+  flex-shrink: 0;
+  border-radius: 0;
+}
+
+.hero h1 {
+  margin: 0 0 8px;
+  font-size: 34px;
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: 0.02em;
+}
+
+.japanese-name {
+  margin: 0 0 18px;
+  font-size: 15px;
+}
+
+.affiliation {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+/* ========================================
+   5. Home sections
+   トップページの6区画
+======================================== */
+
+.section-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: 48px;
+  row-gap: 48px;
+  padding: 10px 0 60px;
+}
+
+.section-item {
+  display: flex;
+  flex-direction: column;
+  color: var(--text);
+  padding: 8px 0;
+}
+
+.section-item:hover {
+  text-decoration: none;
+}
+
+.section-number {
+  color: var(--accent);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+}
+
+.section-item h2 {
+  margin: 8px 0;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.section-item p {
+  margin: 4px 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.section-item:hover h2 {
+  color: var(--accent);
+}
+
+.section-arrow {
+  display: block;
+  margin-top: auto;
+  padding-top: 12px;
+  text-align: right;
+  color: var(--accent);
+  font-size: 20px;
+}
+
+/* ========================================
+   6. Inner pages
+   下層ページの共通設定
+======================================== */
+
+.page-content {
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 60px 0 80px;
+}
+
+.page-content h1 {
+  margin: 0 0 36px;
+  font-size: 32px;
+  font-weight: 500;
+}
+
+.page-content h2 {
+  margin: 40px 0 16px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--line);
+  font-size: 21px;
+  font-weight: 500;
+}
+
+.page-content h3 {
+  font-size: 17px;
+  font-weight: 500;
+}
+
+.page-content p,
+.page-content li {
+  line-height: 1.9;
+}
+
+/* ========================================
+   7. Footer
+   フッター
+======================================== */
+
+.site-footer {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 36px 32px;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+/* ========================================
+   8. Responsive design
+   タブレット・スマートフォン対応
+======================================== */
+
+@media (max-width: 900px) {
+  .site-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .section-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 36px;
+  }
+}
+
+@media (max-width: 600px) {
+  .site-header,
+  .container,
+  .site-footer {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+
+  .site-nav {
+    gap: 8px 16px;
+  }
+
+  .hero {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+    padding: 40px 0 56px;
+  }
+
+  .profile-photo {
+    width: 240px;
+    max-width: 100%;
+  }
+
+  .hero h1 {
+    font-size: 28px;
+  }
+
+  .section-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .page-content {
+    padding-top: 32px;
+  }
+
+  .page-content h1 {
+    font-size: 28px;
+  }
+}
