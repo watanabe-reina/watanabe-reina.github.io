@@ -640,3 +640,146 @@ img {
     padding-bottom: 20px;
   }
 }
+
+
+/* ========================================
+   Miscellaneous
+   ======================================== */
+
+.misc-subtitle {
+  font-size: 1.1rem;
+  color: #666;
+  margin-top: -8px;
+  margin-bottom: 24px;
+  letter-spacing: 0.08em;
+}
+
+.misc-intro {
+  max-width: 780px;
+  line-height: 1.9;
+}
+
+.collection-section {
+  margin-top: 48px;
+  padding-bottom: 36px;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.collection-section h2 {
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: #50738f;
+  line-height: 1.4;
+  margin-bottom: 6px;
+}
+
+.collection-subtitle {
+  font-size: 0.9rem;
+  color: #777;
+  margin-top: 0;
+  margin-bottom: 24px;
+}
+
+.collection-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.collection-grid-wide {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.collection-item {
+  min-width: 0;
+  margin: 0;
+  padding: 20px;
+  border: 1px solid #e8e8e8;
+  border-radius: 6px;
+}
+
+.collection-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 240px;
+  background: #fff;
+  margin-bottom: 20px;
+}
+
+.collection-image img {
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+.collection-number {
+  font-size: 0.7rem;
+  color: #777;
+  letter-spacing: 0.12em;
+  margin-bottom: 8px;
+}
+
+.collection-item h3 {
+  font-size: 1.1rem;
+  font-weight: 500;
+  line-height: 1.5;
+  margin: 0 0 8px;
+}
+
+.collection-japanese {
+  font-size: 0.85rem;
+  color: #666;
+  margin-bottom: 14px;
+}
+
+.collection-description {
+  font-size: 0.9rem;
+  line-height: 1.8;
+  margin-bottom: 12px;
+}
+
+.collection-medium {
+  font-size: 0.8rem;
+  color: #777;
+  line-height: 1.7;
+  padding-top: 12px;
+  border-top: 1px solid #eee;
+}
+
+.collection-note {
+  margin-top: 40px;
+  margin-bottom: 32px;
+  font-size: 0.9rem;
+  color: #777;
+  font-style: italic;
+}
+
+@media (max-width: 900px) {
+  .collection-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .collection-grid,
+  .collection-grid-wide {
+    grid-template-columns: 1fr;
+  }
+
+  .collection-section {
+    margin-top: 32px;
+    padding-bottom: 24px;
+  }
+
+  .collection-item {
+    padding: 16px;
+  }
+
+  .collection-image {
+    height: 220px;
+  }
+}
