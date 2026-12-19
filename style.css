@@ -835,3 +835,11 @@ img {
   color: #666;
   font-size: 0.85rem;
 }
+
+.misc-artwork-note {
+  max-width: 780px;
+  font-size: 0.9rem;
+  color: #666;
+  font-style: italic;
+  line-height: 1.8;
+}
