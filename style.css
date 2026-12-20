@@ -843,3 +843,43 @@ img {
   font-style: italic;
   line-height: 1.8;
 }
+
+
+/* Journal articles */
+
+.journal-section {
+  margin-top: 40px;
+  margin-bottom: 48px;
+}
+
+.journal-section h2 {
+  font-size: 1.4rem;
+  font-weight: 500;
+  padding-bottom: 12px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.journal-item {
+  padding-bottom: 16px;
+}
+
+.journal-item h3 {
+  font-size: 1.05rem;
+  font-weight: 500;
+  line-height: 1.7;
+  margin-bottom: 10px;
+}
+
+.journal-authors,
+.journal-name {
+  font-size: 0.9rem;
+  line-height: 1.7;
+  margin: 4px 0;
+}
+
+.journal-status {
+  font-size: 0.85rem;
+  color: #50738f;
+  margin-top: 8px;
+}
